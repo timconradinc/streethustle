@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+.godot/
+build/
+self-test.json
+screenshot.png

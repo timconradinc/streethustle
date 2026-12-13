@@ -1,0 +1,711 @@
+{
+ "version": 1,
+ "values": [
+  {
+   "name": "starting cash",
+   "group": "economy",
+   "value": 2000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "starting debt",
+   "group": "economy",
+   "value": 5500,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "starting bank",
+   "group": "economy",
+   "value": 0,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "coat space",
+   "group": "economy",
+   "value": 100,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "units"
+  },
+  {
+   "name": "max health",
+   "group": "health",
+   "value": 100,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": "game length",
+   "group": "rules",
+   "value": 30,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "days"
+  },
+  {
+   "name": "days per trip",
+   "group": "rules",
+   "value": 1,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "days"
+  },
+  {
+   "name": "debt interest per day",
+   "group": "economy",
+   "value": 10,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "bank interest per day",
+   "group": "economy",
+   "value": 5,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "final score",
+   "group": "scoring",
+   "value": "cash + bank - debt (0 if dead)",
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": "high score slots",
+   "group": "scoring",
+   "value": 10,
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "max debt when borrowing",
+   "group": "economy",
+   "value": 30000,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "collector debt threshold",
+   "group": "economy",
+   "value": 16500,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "collector chance",
+   "group": "events",
+   "value": 20,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "collector damage",
+   "group": "events",
+   "value": "5-15",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "Acid min price",
+   "group": "market",
+   "value": 1000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Acid max price",
+   "group": "market",
+   "value": 4400,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Cocaine min price",
+   "group": "market",
+   "value": 15000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Cocaine max price",
+   "group": "market",
+   "value": 29000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Hashish min price",
+   "group": "market",
+   "value": 480,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Hashish max price",
+   "group": "market",
+   "value": 1280,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Heroin min price",
+   "group": "market",
+   "value": 5500,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Heroin max price",
+   "group": "market",
+   "value": 13000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Ludes min price",
+   "group": "market",
+   "value": 11,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Ludes max price",
+   "group": "market",
+   "value": 60,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "MDA min price",
+   "group": "market",
+   "value": 1500,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "MDA max price",
+   "group": "market",
+   "value": 4400,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Opium min price",
+   "group": "market",
+   "value": 540,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Opium max price",
+   "group": "market",
+   "value": 1250,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "PCP min price",
+   "group": "market",
+   "value": 1000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "PCP max price",
+   "group": "market",
+   "value": 2500,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Peyote min price",
+   "group": "market",
+   "value": 220,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Peyote max price",
+   "group": "market",
+   "value": 700,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Shrooms min price",
+   "group": "market",
+   "value": 630,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Shrooms max price",
+   "group": "market",
+   "value": 1300,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Speed min price",
+   "group": "market",
+   "value": 90,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Speed max price",
+   "group": "market",
+   "value": 250,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Weed min price",
+   "group": "market",
+   "value": 315,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Weed max price",
+   "group": "market",
+   "value": 890,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "goods offered per market",
+   "group": "market",
+   "value": "7-12 of 12",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "price event chance",
+   "group": "market",
+   "value": 15,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "price crash divisor",
+   "group": "market",
+   "value": 4,
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "price spike multiplier",
+   "group": "market",
+   "value": 4,
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "Old Docks police",
+   "group": "locations",
+   "value": 10,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Neon Strip police",
+   "group": "locations",
+   "value": 70,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Riverside Park police",
+   "group": "locations",
+   "value": 15,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Downtown police",
+   "group": "locations",
+   "value": 90,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Pier Arcade police",
+   "group": "locations",
+   "value": 20,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Southside police",
+   "group": "locations",
+   "value": 50,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Eastgate police",
+   "group": "locations",
+   "value": 40,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Harbor Island police",
+   "group": "locations",
+   "value": 60,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "cop chance factor",
+   "group": "cops",
+   "value": 0.4,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "x police% (only when carrying goods)"
+  },
+  {
+   "name": "cop health",
+   "group": "cops",
+   "value": 5,
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "max deputies",
+   "group": "cops",
+   "value": "min(1 + day/5, 6)",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "player hit chance",
+   "group": "cops",
+   "value": 60,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "cop hit chance",
+   "group": "cops",
+   "value": 30,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "cop damage",
+   "group": "cops",
+   "value": "3-8",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "run chance",
+   "group": "cops",
+   "value": "65% - 7% per extra cop, min 20%",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "cop reward per cop",
+   "group": "cops",
+   "value": "1000-1500",
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "doctor price",
+   "group": "cops",
+   "value": "1000-3000",
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "mugging chance",
+   "group": "events",
+   "value": 5,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "mugging loss",
+   "group": "events",
+   "value": "10-30% of cash",
+   "estimated": true,
+   "source": "estimated; settings.json"
+  },
+  {
+   "name": "find goods chance",
+   "group": "events",
+   "value": 8,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "find goods amount",
+   "group": "events",
+   "value": "3-10",
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "units"
+  },
+  {
+   "name": "coat offer chance",
+   "group": "events",
+   "value": 8,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "coat offer price",
+   "group": "events",
+   "value": "150-250",
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "coat offer space",
+   "group": "events",
+   "value": 20,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "units"
+  },
+  {
+   "name": "gun offer chance",
+   "group": "events",
+   "value": 4,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "Pocket .22 price",
+   "group": "guns",
+   "value": 2900,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Pocket .22 damage",
+   "group": "guns",
+   "value": 4,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": "9mm Pistol price",
+   "group": "guns",
+   "value": 3000,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "9mm Pistol damage",
+   "group": "guns",
+   "value": 4,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": ".38 Revolver price",
+   "group": "guns",
+   "value": 3500,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": ".38 Revolver damage",
+   "group": "guns",
+   "value": 5,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": "Snub .45 price",
+   "group": "guns",
+   "value": 3100,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "$"
+  },
+  {
+   "name": "Snub .45 damage",
+   "group": "guns",
+   "value": 7,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json"
+  },
+  {
+   "name": "gun space",
+   "group": "guns",
+   "value": 4,
+   "estimated": true,
+   "source": "classic genre default from public knowledge, not read from the target; settings.json",
+   "unit": "units"
+  },
+  {
+   "name": "gun sell-back",
+   "group": "guns",
+   "value": 50,
+   "estimated": true,
+   "source": "estimated; settings.json",
+   "unit": "%"
+  },
+  {
+   "name": "buy",
+   "group": "controls",
+   "value": "B",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "sell",
+   "group": "controls",
+   "value": "S",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "drop",
+   "group": "controls",
+   "value": "D",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "jet",
+   "group": "controls",
+   "value": "J then 1-8",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "loan shark",
+   "group": "controls",
+   "value": "L",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "bank",
+   "group": "controls",
+   "value": "K",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "stash",
+   "group": "controls",
+   "value": "T",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "gun shop",
+   "group": "controls",
+   "value": "G",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "quit",
+   "group": "controls",
+   "value": "Q",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "run from cops",
+   "group": "controls",
+   "value": "R",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "fight cops",
+   "group": "controls",
+   "value": "F",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "mouse",
+   "group": "controls",
+   "value": "click price to buy, click coat item to sell",
+   "estimated": true,
+   "source": "estimated; game.js"
+  },
+  {
+   "name": "quantity steps",
+   "group": "controls",
+   "value": "-10/-1/+1/+10, None/Half/All (money: 100/1000)",
+   "estimated": true,
+   "source": "person's request (round 3)"
+  },
+  {
+   "name": "phone layout",
+   "group": "controls",
+   "value": "portrait single column below 1:1 aspect, touch buttons",
+   "estimated": true,
+   "source": "person's request (round 3)"
+  }
+ ]
+}
